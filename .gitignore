@@ -1,0 +1,11 @@
+# Ignore trained ML models
+*.pkl
+fake_review_distilbert_model2/
+fake_review_distilbert_tokenizer2/
+
+# Ignore datasets
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc

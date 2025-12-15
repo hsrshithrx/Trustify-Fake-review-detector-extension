@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Fake Review Detector",
+  "version": "1.1",
+  "description": "Detects fake restaurant reviews using an AI model with confidence score.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "host_permissions": ["http://127.0.0.1:5000/*"]
+}
